@@ -3,7 +3,7 @@ name: Build and Deploy Static Website
 on:
   push:
     branches:
-      - master
+      - maincle
   workflow_dispatch:
 
 permissions:
